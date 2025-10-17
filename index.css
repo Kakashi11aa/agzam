@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(45deg, #43cea2, #185a9d);
+  height: 100%;
+  margin: 0;
+  background-attachment: fixed;
+}
+
+#clock {
+  font-family: monospace;
+  font-weight: bold;
+  color: antiquewhite;
+  text-shadow: 2px 2px 4px rgb(255 255 255 / 50%);
+  font-size: 25px;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.2); /* полупрозрачный белый */
+  backdrop-filter: blur(10px);          /* размывает фон */
+  -webkit-backdrop-filter: blur(10px);  /* для Safari */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header > h1 {
+  text-transform: uppercase;
+  font-family: monospace;
+  font-weight: bold;
+  color: antiquewhite;
+  font-size: 30px;
+}
+
+header > button {
+  padding: 10px 50px;
+}
+
+.burger {
+  width: 30px;
+  height: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 2;
+  position: relative;
+}
+
+.burger span {
+  height: 4px;
+  background-color: #333;
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  font-family: monospace;
+  margin-top: 40px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: antiquewhite;
+  min-width: 300px;
+  width: 90%;
+}
+
+.list1 {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 5px;
+  padding: 20px;
+}
+
+h2 {
+  color: antiquewhite;
+}
